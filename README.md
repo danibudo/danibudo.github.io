@@ -1,1 +1,12 @@
-# danibudo.github.io
+# FS my F
+## Help me get Facial Feminization Surgery
+
+I’m Dani, a doll (trans woman) who really wants to get her FFS (Facial Feminization Surgery) soon. Long story short, I struggle with gender dysphoria (also about my face) and I think FFS would make me a lot happier. You can donate directly and/or read more details below.
+
+⬇️ By dropping 10 euros into my surgery piggy bank you make me 0.1% happier ⬇️
+- [Revolut](https://revolut.me/danibudo) (revtag @danibudo)
+- Dutch bank account? [Tikkie](https://tikkie.me/pay/raip7qvmclqc03r86scb)
+- Bank transfer:
+  - Name: DAM Budo
+  - IBAN: NL92 INGB 0112 1825 50
+  - BIC: INGBNL2A
