@@ -1,3 +1,7 @@
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+
 # FS my F
 ## Help me get Facial Feminization Surgery
 
