@@ -10,3 +10,7 @@ I’m Dani, a doll (trans woman) who really wants to get her FFS (Facial Feminiz
   - Name: DAM Budo
   - IBAN: NL92 INGB 0112 1825 50
   - BIC: INGBNL2A
+
+<nav>
+  <a class="nav-button" href="why.md">Why do I need this?</a>
+</nav>
