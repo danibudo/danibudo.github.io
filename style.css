@@ -1,0 +1,13 @@
+.nav-button {
+  display: inline-block;
+  padding: 10px 16px;
+  margin: 4px;
+  background: #2f6feb;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.nav-button:hover {
+  background: #1f56c2;
+}
