@@ -16,5 +16,5 @@ I’m Dani, a doll (trans woman) who really wants to get her FFS (Facial Feminiz
   - BIC: INGBNL2A
 
 <nav>
-  <a class="nav-button" href="why.md">Why do I need this?</a>
+  <a class="nav-button" href="why.html">Why do I need this?</a>
 </nav>
