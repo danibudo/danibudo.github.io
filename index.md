@@ -9,6 +9,7 @@ I’m Dani, a doll (trans woman) who really wants to get her FFS (Facial Feminiz
 
 ⬇️ Each 10 euros you're dropping into my surgery piggy bank bring me 0.1% closer ⬇️
 - [Revolut](https://revolut.me/danibudo) (revtag @danibudo)
+- [MobilePay](https://qr.mobilepay.fi/box/b5da9735-f16e-4156-97e9-b8f3bfc54b50/pay-in)
 - Dutch bank account? [Tikkie](https://tikkie.me/pay/raip7qvmclqc03r86scb)
 - Bank transfer:
   - Name: DAM Budo
